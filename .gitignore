@@ -1,0 +1,12 @@
+
+# Modelo entrenado pesado
+models/*.joblib
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Streamlit
+.streamlit/secrets.toml
